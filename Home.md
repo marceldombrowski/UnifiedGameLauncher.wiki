@@ -3,11 +3,23 @@
 
 Thanks for taking the time to read through this page. It is a hobby project (meaning I do not get paid for it and I am not endorsed by anybody for creating it) and I am developing it in my spare time.
 
+## About
+
+Don't you hate launching Steam, Origin, Battle.net, Gog Galaxy, uPlay, and all the other services just to figure out what you want to play?
+
+With this app you can add all games from all launchers into a unified list. No more digging through several apps to find what you want to play. Just dig through this list :)
+
+This program is free of charge and open source as we do believe in open source software. This program will never spy on you. Everything you do is only saved locally. 
+
+We might add support for accounts later on if this is a feature that we find useful and if this feature is requested. If this will happen, your list of games will be stored encrypted online. No information will be shared with third parties.
+
+
+## Helping
 
 If you want to help, please feel free to fork this project and implement your own ideas. You can then ask to merge your changes with this project at which point I will review them and update the main branch accordingly. You will then also be added to the list of contributors.
 
 
-**Todo**
+## Todo
 
 - Importing from steam should be better. need a routine to parse the appinfo.vdf file as it contains all the necessary information
 - Editing game info is still missing
@@ -17,6 +29,6 @@ If you want to help, please feel free to fork this project and implement your ow
 - Discord integration for chat, voice chat and user interaction
 
 
-**Donations**
+## Donations
 
 Donations are greatly appreciated as they show your support for our ongoing development. As of now we only accept Bitcoins for donations, please donate to this address: 17CQW4QVtkStvPjZcs6T2GqJHtjvoATBeM
