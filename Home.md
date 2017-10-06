@@ -15,6 +15,16 @@ This program is free of charge and open source as we do believe in open source s
 We might add support for accounts later on if this is a feature that we find useful and if this feature is requested. If this will happen, your list of games will be stored encrypted online. No information will be shared with third parties.
 
 
+## Releases
+
+The latest releases can be found here: https://github.com/marceldombrowski/UnifiedGameLauncher/releases
+
+
+## Code
+
+The code can be checked out from here: https://github.com/marceldombrowski/UnifiedGameLauncher
+
+
 ## Helping
 
 If you want to help, please feel free to fork this project and implement your own ideas. You can then ask to merge your changes with this project at which point I will review them and update the main branch accordingly. You will then also be added to the list of contributors.
