@@ -1,5 +1,6 @@
-# Welcome to the UnifiedGameLauncher Wiki!
+# Welcome to the Unified Game Launcher YES (UGLY) Wiki!
 
+_Note: this is only our internal name right now, it might change depending on whether we can come up with a better name_
 
 Thanks for taking the time to read through this page. It is a hobby project (meaning I do not get paid for it and I am not endorsed by anybody for creating it) and I am developing it in my spare time.
 
