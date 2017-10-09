@@ -37,7 +37,6 @@ If you want to help, please feel free to fork this project and implement your ow
 ## Todo
 
 - Importing from steam should be better. need a routine to parse the appinfo.vdf file as it contains all the necessary information
-- Editing game info is still missing
 - The app does not have a routine to handle apps with the same executable filenames
 - Importing from other launchers is still missing
 - Auto-update would be nice
